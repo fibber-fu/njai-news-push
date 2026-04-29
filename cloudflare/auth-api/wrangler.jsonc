@@ -1,0 +1,59 @@
+{
+  "name": "neuraljunction-auth",
+  "main": "src/index.js",
+  "compatibility_date": "2026-03-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "vars": {
+    "PUBLIC_SITE_ORIGIN": "https://njai.tech",
+    "PUBLIC_SITE_WWW_ORIGIN": "https://www.njai.tech",
+    "PUBLIC_ADMIN_ORIGIN": "https://admin.njai.tech",
+    "PUBLIC_API_ORIGIN": "https://api.njai.tech",
+    "SITE_PROXY_ORIGIN": "https://neuraljunction.pages.dev",
+    "VIDEO_FETCH_SERVICE_URL": "",
+    "SILICONFLOW_API_BASE": "https://api.siliconflow.cn/v1",
+    "SILICONFLOW_ASR_MODEL": "FunAudioLLM/SenseVoiceSmall",
+    "MINIMAX_API_BASE": "https://api.minimaxi.com/anthropic/v1",
+    "MINIMAX_MODEL": "MiniMax-M2.7",
+    "RESEND_FROM": "auth@njai.tech",
+    "ADMIN_EMAILS": "mail@bndsfbr.top,fuborui2009@126.com,neuraljunction@163.com,admin@njai.tech"
+  },
+  "routes": [
+    {
+      "pattern": "njai.tech",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.njai.tech",
+      "custom_domain": true
+    },
+    {
+      "pattern": "api.njai.tech",
+      "custom_domain": true
+    },
+    {
+      "pattern": "admin.njai.tech",
+      "custom_domain": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "neuraljunction-auth",
+      "database_id": "cbe1181d-ee84-44fd-bba8-5994d6389555"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "PROFILES_BUCKET",
+      "bucket_name": "neuraljunction-user-profiles"
+    },
+    {
+      "binding": "MEDIA_BUCKET",
+      "bucket_name": "neuraljunction-media"
+    }
+  ]
+}

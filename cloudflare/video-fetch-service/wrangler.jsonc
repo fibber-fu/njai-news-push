@@ -1,0 +1,36 @@
+{
+  "name": "neuraljunction-video-fetch",
+  "main": "src/index.js",
+  "compatibility_date": "2026-04-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "vars": {
+    "SILICONFLOW_API_BASE": "https://api.siliconflow.cn/v1",
+    "SILICONFLOW_ASR_MODEL": "FunAudioLLM/SenseVoiceSmall",
+    "LOG_LEVEL": "INFO"
+  },
+  "containers": [
+    {
+      "class_name": "DouyinFetchContainer",
+      "image": "./Dockerfile",
+      "max_instances": 2
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DOUYIN_FETCHER",
+        "class_name": "DouyinFetchContainer"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["DouyinFetchContainer"]
+    }
+  ]
+}

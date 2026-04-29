@@ -1,0 +1,11 @@
+{
+  "name": "neuraljunction-video-fetch-service",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/containers": "latest"
+  },
+  "devDependencies": {
+    "wrangler": "^4.80.0"
+  }
+}

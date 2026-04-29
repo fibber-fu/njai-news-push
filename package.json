@@ -1,0 +1,16 @@
+{
+  "name": "ai-news-morning",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update": "node ./scripts/update-news.mjs",
+    "server": "node ./server/index.mjs",
+    "dev": "node ./server/index.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.1.1",
+    "nodemailer": "^7.0.5"
+  }
+}

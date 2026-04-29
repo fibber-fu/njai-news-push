@@ -1,0 +1,11 @@
+.generated/
+node_modules/
+.env*
+server-data/
+.wrangler/
+logs/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+*.~#*
